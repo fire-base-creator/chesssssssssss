@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Profile</title><link rel="stylesheet" href="/css/profile.css"></head>
+<body>
+<div class="profile-container">
+<img id="avatar" src="/assets/default-avatar.svg">
+<h2 id="profile-username"></h2>
+<p>Rating: <span id="profile-rating"></span></p>
+<p>Games Played: <span id="games-played"></span></p>
+<p>Wins: <span id="wins"></span></p>
+<p>Losses: <span id="losses"></span></p>
+<p>Draws: <span id="draws"></span></p>
+<button onclick="editProfile()">Edit Profile</button>
+<button onclick="location.href='/dashboard.html'">Back</button>
+</div>
+<script src="/js/auth.js"></script>
+<script src="/js/profile.js"></script>
+</body>
+</html>

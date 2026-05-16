@@ -1,0 +1,3 @@
+body.dark { background: #121212; color: #ffffff; }
+body.dark .square.light { background: #3a3a3a; }
+body.dark .square.dark { background: #1a1a1a; }
